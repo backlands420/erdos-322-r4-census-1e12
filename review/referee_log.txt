@@ -1,0 +1,7 @@
+censusB T 10^10   -> quadruples=284502727
+censusB T 10^11   -> quadruples=2830709150
+censusB T 10^12   -> quadruples=28226341202   (census4a: entries=28226341202)
+censusB W [990000000001,1000000000001): distinct=243371347 entries=281596144 hist 1:210701222 2:28034657 3:3895952 4:605907 5:102229 6:22425 7:5190 8:2487 9:865 10:252 11:84 12:44 13:24 14:6 15:1 16:1 19:1
+   = difference of census4a cumulative checkpoints n<=10^12 minus n<=9.9*10^11 (identical, all histogram entries)
+censusB W [850000000001,860000000001): distinct=243649689 entries=281748191 hist ... 23:1 (identical to the difference of checkpoints 8.6*10^11 and 8.5*10^11)
+censusB C cand_sample.txt: C checked 5695 candidates, mismatches 0   (all 2695 values with u>=13 plus 3000 random with 8<=u<=12)
